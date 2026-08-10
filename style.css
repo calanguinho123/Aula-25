@@ -1,0 +1,189 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO PRINCIPAL */
+#cabecalho-principal {
+    background: #0ea5e9;
+    color: #0f172a;
+    text-align: center;
+    padding: 25px;
+    border-radius: 0 0 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#menu-navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* BOTÕES DE NAVEGAÇÃO */
+.tab-btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    background: #334155;
+    color: #e2e8f0;
+    transition: 0.3s;
+}
+
+.tab-btn:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+.tab-btn.ativo {
+    background: #22c55e;
+    color: #0f172a;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+/* CONTEÚDO PRINCIPAL */
+#conteudo-principal {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+}
+
+#secao-destaque {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #0ea5e9;
+}
+
+/* LÓGICA DAS ABAS */
+.aba {
+    display: none;
+}
+
+.aba.ativa {
+    display: block;
+}
+
+/* LISTAS INTERNAS */
+#conteudo-principal ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+#conteudo-principal li {
+    margin-bottom: 5px;
+}
+
+/* CARDS GERAIS */
+.card {
+    background: #1e293b;
+    color: #e2e8f0;
+    padding: 20px;
+    margin: 20px 0; 
+    border-radius: 20px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* BARRAS DE PROGRESSO */
+.barra {
+    width: 100%;
+    height: 15px;
+    background: #334155;
+    border-radius: 50px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progresso {
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e, #38bdf8);
+}
+
+/* BOTÕES GERAIS */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    background: #38bdf8;
+    color: #0f172a;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+/* SEÇÃO DE RECURSOS (GRID DE CARDS) */
+#secao-recursos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.box {
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#card-1 { background-color: #3b82f6; }
+#card-2 { background-color: #10b981; }
+#card-3 { background-color: #f59e0b; }
+
+/* RODAPÉ */
+#rodape-pagina {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    border-top: 1px solid #1e293b;
+}
+
+/* REGRAS DE RESPONSIVIDADE */
+@media (max-width: 768px) {
+    #menu-navegacao {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        width: 100%;
+    }
+
+    .tab-btn {
+        width: 100%;
+        text-align: center;
+        font-size: 0.85rem;
+    }
+
+    #secao-recursos {
+        grid-template-columns: 1fr;
+    }
+
+    .card .btn, #horasEstudadas {
+        width: 100%;
+    }
+}

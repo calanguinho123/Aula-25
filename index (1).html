@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Desenvolvimento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="cabecalho-principal">
+        <h1>Meu Plano de Desenvolvimento</h1>
+        <nav id="menu-navegacao">
+            <button class="tab-btn ativo" onclick="mostrarAba('cursos', this)">Cursos na Alura</button>
+            <button class="tab-btn" onclick="mostrarAba('projetos', this)">Projetos JS</button>
+            <button class="tab-btn" onclick="mostrarAba('portfolio', this)">Portfólio</button>
+            <button class="tab-btn" onclick="mostrarAba('curriculo', this)">Currículo</button>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+        
+        <section id="secao-destaque">
+            <h2>Bem-vindo ao Projeto</h2>
+            <p>Lembrando que isso tudo é apenas um teste da minha primeira programação.</p>
+        </section>
+
+        <section id="cursos" class="aba ativa">
+            <h2>Cursos na Alura</h2>
+            <ul>
+                <li>HTML e CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <div class="card" data-objetivo="html-css">
+                <h3>HTML e CSS</h3>
+                <p>Concluído</p>
+                <div class="barra">
+                    <div class="progresso" style="width:100%"></div>
+                </div>
+                <p style="margin-top: 15px;">Tempo dedicado: <strong class="tempo">0</strong> horas</p>
+                <button class="btn" onclick="adicionarTempo('html-css')">+ 1 Hora</button>
+            </div>
+
+            <div class="card" data-objetivo="javascript">
+                <h3>JavaScript</h3>
+                <p>Em andamento</p>
+                <div class="barra">
+                    <div class="progresso" style="width:70%"></div>
+                </div>
+                <p style="margin-top: 15px;">Tempo dedicado: <strong class="tempo">0</strong> horas</p>
+                <button class="btn" onclick="adicionarTempo('javascript')">+ 1 Hora</button>
+            </div>
+        </section>
+
+        <section id="projetos" class="aba">
+            <h2>Projetos JavaScript</h2>
+
+            <div class="card" data-objetivo="calculadora">
+                <h3>Calculadora</h3>
+                <p>Projeto utilizando HTML, CSS e JavaScript.</p>
+                <p style="margin-top: 15px;">Tempo dedicado: <strong class="tempo">0</strong> horas</p>
+                <button class="btn" onclick="adicionarTempo('calculadora')">+ 1 Hora</button>
+            </div>
+
+            <div class="card" data-objetivo="lista-tarefas">
+                <h3>Lista de Tarefas</h3>
+                <p>Aplicação para gerenciamento de tarefas.</p>
+                <p style="margin-top: 15px;">Tempo dedicado: <strong class="tempo">0</strong> horas</p>
+                <button class="btn" onclick="adicionarTempo('lista-tarefas')">+ 1 Hora</button>
+            </div>
+        </section>
+
+        <section id="portfolio" class="aba">
+            <h2>Meu Portfólio</h2>
+            <div class="card">
+                <h3>Miguel Elvis Franck de Souza</h3>
+                <p>Desenvolvedor Front-End em formação.</p>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <p style="margin-top: 15px;">
+                    GitHub:
+                    <a href="https://github.com/miguelfrancksouza-sudo" target="_blank">Meu GitHub</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="curriculo" class="aba">
+            <h2>Currículo</h2>
+            <div class="card">
+                <h3>Formação</h3>
+                <p>Curso de Desenvolvimento Web</p>
+                <h3>Habilidades</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Adaptabilidade</li>
+                    <li>Responsabilidade</li>
+                </ul>
+                <button class="btn">Baixar Currículo</button>
+            </div>
+        </section>
+
+        <section class="card" style="margin-top: 30px; border: 2px dashed #38bdf8;">
+            <h3>🏆 Analisador de Dedicação</h3>
+            <p>Insira quantas horas você já estudou JavaScript para ver seu status:</p>
+            <input type="number" id="horasEstudadas" placeholder="Ex: 15" 
+                   style="padding: 8px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: white; margin-top: 10px; width: 100px;">
+            <button class="btn" onclick="executarAnalise()">Analisar Desempenho</button>
+            <p id="resultadoAnalise" style="margin-top: 15px; font-weight: bold; color: #22c55e;"></p>
+        </section>
+
+        <section id="secao-recursos" style="margin-top: 30px;">
+            <div id="card-1" class="box"><h3>Front-End</h3></div>
+            <div id="card-2" class="box"><h3>Soft Skills</h3></div>
+            <div id="card-3" class="box"><h3>Projetos</h3></div>
+        </section>
+
+    </main>
+
+    <footer id="rodape-pagina">
+        <p>&copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
